@@ -34,7 +34,7 @@ The graphical interface displays the real-time voltage ($0\text{V}$ to $5\text{V
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/RGRmTS/joystick-signal-conditioning.git](https://github.com/RGRmTS/joystick-signal-conditioning.git)
+   git clone https://github.com/RGRmTS/joystick-signal-conditioning.git
    cd joystick-signal-conditioning
    ```
 
@@ -89,7 +89,7 @@ A interface gráfica exibe a tensão em tempo real ($0\text{V}$ a $5\text{V}$) n
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/RGRmTS/joystick-signal-conditioning.git](https://github.com/RGRmTS/joystick-signal-conditioning.git)
+   git clone https://github.com/RGRmTS/joystick-signal-conditioning.git
    cd joystick-signal-conditioning
    ```
 
