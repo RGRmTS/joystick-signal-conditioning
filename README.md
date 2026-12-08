@@ -22,6 +22,10 @@ The graphical interface displays the real-time voltage ($0\text{V}$ to $5\text{V
 2. **Mode 2 (`2: Drift/Carga`):** Simulates impedance mismatch (loading effect using a $10\text{k}\Omega$ load resistor $R_L$ over a $10\text{k}\Omega$ potentiometer $R_P$) combined with electrical noise and DC offset (simulating severe joystick drift).
 3. **Mode 3 (`3: AOP+Filtro`):** Simulates a hardware **Operational Amplifier (Op-Amp) voltage follower buffer** (eliminating the loading effect due to high input impedance) paired with a **low-pass filter** (implemented via a 12-sample moving average) to suppress noise and stabilize the analog stick.
 
+| Mode 1: Normal | Mode 2: Drift / Loading Effect | Mode 3: Op-Amp Buffer + Filter |
+| :---: | :---: | :---: |
+| <img width="300" alt="Mode 1" src="https://github.com/user-attachments/assets/20524f4a-74ea-4ec3-b715-1c8e44015be5" /> | <img width="300" alt="Mode 2" src="https://github.com/user-attachments/assets/7aca8912-4544-4e02-b870-809afe1850ef" /> | <img width="300" alt="Mode 3" src="https://github.com/user-attachments/assets/97a9d77d-f942-4c9b-81de-827395129bdc" /> |
+
 ### 💻 System Requirements & Dependencies
 * **Operating System:** Linux (developed and tested on **Ubuntu-based** distributions, such as Linux Mint). *Note: This project relies on `/dev/uinput` and `evdev`, so it will not run natively on Windows or macOS.*
 * **Python:** Python 3.8 or higher.
@@ -76,6 +80,10 @@ A interface gráfica exibe a tensão em tempo real ($0\text{V}$ a $5\text{V}$) n
 1. **Modo 1 (`1: Normal`):** Repasse direto do sinal bruto ideal do potenciômetro ($0\text{V} - 5\text{V}$) sem interferências.
 2. **Modo 2 (`2: Drift/Carga`):** Simula o descasamento de impedâncias (efeito de carga aplicando um resistor de carga $R_L = 10\text{k}\Omega$ sobre um potenciômetro $R_P = 10\text{k}\Omega$) somado a ruído elétrico e *offset* DC (simulando um controle com *drift* severo).
 3. **Modo 3 (`3: AOP+Filtro`):** Simula a atuação de um **Amplificador Operacional (AOP) na configuração Buffer / Seguidor de Tensão** (eliminando o efeito de carga devido à sua altíssima impedância de entrada) aliado a um **filtro passa-baixas** (implementado via média móvel de 12 amostras) para atenuar ruídos e estabilizar o analógico.
+
+| Modo 1: Normal | Modo 2: Drift / Efeito de Carga | Modo 3: Buffer AOP + Filtro |
+| :---: | :---: | :---: |
+| <img width="300" alt="Modo 1" src="https://github.com/user-attachments/assets/20524f4a-74ea-4ec3-b715-1c8e44015be5" /> | <img width="300" alt="Modo 2" src="https://github.com/user-attachments/assets/7aca8912-4544-4e02-b870-809afe1850ef" /> | <img width="300" alt="Modo 3" src="https://github.com/user-attachments/assets/97a9d77d-f942-4c9b-81de-827395129bdc" /> |
 
 ### 💻 Requisitos do Sistema e Dependências
 * **Sistema Operacional:** Linux (desenvolvido e testado em distribuições **baseadas em Ubuntu**, como o Linux Mint). *Nota: Como o projeto depende diretamente de `/dev/uinput` e da biblioteca `evdev`, ele foi projetado exclusivamente para Linux e não funciona nativamente no Windows ou macOS.*
